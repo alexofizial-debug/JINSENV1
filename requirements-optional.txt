@@ -1,0 +1,4 @@
+# Opcionales: JINSEN funciona sin ellos. Instálelos con:  .venv\Scripts\pip install -r requirements-optional.txt
+piper-tts>=1.2          # voz neural LOCAL sin Internet (Configuración > Voz y micrófono > Motor de voz > Local)
+# GPU NVIDIA para el reconocimiento de voz: instale CUDA 12 y cuDNN 9 desde nvidia.com
+# (o: pip install nvidia-cublas-cu12 nvidia-cudnn-cu12) y elija «GPU» en Configuración.

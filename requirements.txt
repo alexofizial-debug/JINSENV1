@@ -1,0 +1,25 @@
+# Interfaz
+PySide6-Essentials>=6.6
+# IA
+anthropic>=0.60
+requests>=2.31
+# Voz
+numpy>=1.26
+sounddevice>=0.4.6
+faster-whisper>=1.0
+edge-tts>=6.1
+miniaudio>=1.59
+livekit>=1.0          # cancelación de eco (WebRTC AEC3); si falta, JINSEN usa un modo de respaldo
+# Sistema
+psutil>=5.9
+pyautogui>=0.9.54
+Pillow>=10
+pynput>=1.7
+send2trash>=1.8
+keyring>=24
+pypdf>=4
+python-docx>=1.1
+pycaw; sys_platform == "win32"
+uiautomation>=2.0; sys_platform == "win32"   # hacer clic en botones por su nombre
+cryptography>=42                              # cifrado de la memoria en el disco
+comtypes; sys_platform == "win32"
